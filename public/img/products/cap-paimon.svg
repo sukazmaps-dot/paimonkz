@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0e7ff"/><stop offset="100%" stop-color="#c7d2fe"/></linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="24" fill="url(#bg)"/>
+  <circle cx="120" cy="122" r="74" fill="#fff" opacity=".65"/>
+  <!-- Cap crown -->
+  <path d="M56 134c0-40 28-66 64-66s64 26 64 66H56z" fill="#1e3a8a" stroke="#14284f" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M88 134c4-38 16-66 32-66s28 28 32 66H88z" fill="#fff" stroke="#14284f" stroke-width="4"/>
+  <!-- Button on top -->
+  <circle cx="120" cy="64" r="6" fill="#ff6fae" stroke="#14284f" stroke-width="3.5"/>
+  <!-- Visor -->
+  <path d="M46 134c22-10 126-10 148 0-12 18-42 26-74 26s-62-8-74-26z" fill="#ff6fae" stroke="#14284f" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Star emblem -->
+  <path d="M120 84l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" fill="#facc15" stroke="#14284f" stroke-width="3" stroke-linejoin="round"/>
+</svg>

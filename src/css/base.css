@@ -1,0 +1,173 @@
+:root {
+  /* Authentic Paimon Brand Palette — derived directly from logo.png (#5a91d2 sky blue + #142a51 midnight navy) */
+  --brand-blue: #5a91d2;
+  --brand-blue-deep: #3469ad;
+  --brand-blue-soft: rgba(90, 145, 210, 0.12);
+  --brand-blue-border: rgba(90, 145, 210, 0.34);
+
+  /* Tinted Airy Neutrals (Whisper-light glacial canvas + crisp white surfaces) */
+  --bg: #f7faff;
+  --surface: #ffffff;
+  --surface-subtle: #edf4fc;
+  --surface-hover: #e1ecfa;
+  --stage: #f0f5fc;
+
+  /* Navy-tinted Typography Hierarchy */
+  --text: #142a51;
+  --text-secondary: #4a6287;
+  --text-tertiary: #7990b2;
+
+  /* Delicate Hairline Navy Borders */
+  --border: rgba(20, 42, 81, 0.085);
+  --border-strong: rgba(20, 42, 81, 0.17);
+
+  /* Primary & Accent Tokens */
+  --primary: #142a51;
+  --primary-hover: #1f3e74;
+  --primary-fg: #ffffff;
+  --accent: #5a91d2;
+  --accent-deep: #3469ad;
+  --accent-soft: rgba(90, 145, 210, 0.14);
+  --badge-bg: #3469ad;
+  --badge-fg: #ffffff;
+
+  --status-ok: #15803d;
+  --status-wait: #b45309;
+
+  /* Multi-layered Navy-tinted Ambient Shadows (Stripe / Apple technique) */
+  --shadow-sm: 0 1px 2px rgba(20, 42, 81, 0.04);
+  --shadow-md: 0 2px 6px rgba(20, 42, 81, 0.04), 0 12px 28px rgba(20, 42, 81, 0.07);
+  --shadow-lg: 0 8px 24px rgba(20, 42, 81, 0.09), 0 24px 48px rgba(20, 42, 81, 0.12);
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-display: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --header-h: 63px;
+
+  color-scheme: light;
+  box-sizing: border-box;
+}
+
+:root[data-theme="dark"] {
+  --brand-blue: #6aa2e3;
+  --brand-blue-deep: #8abaf0;
+  --brand-blue-soft: rgba(106, 162, 227, 0.16);
+  --brand-blue-border: rgba(106, 162, 227, 0.34);
+
+  --bg: #0b1426;
+  --surface: #111f38;
+  --surface-subtle: #172949;
+  --surface-hover: #1f365e;
+  --stage: #152542;
+
+  --text: #f1f6fd;
+  --text-secondary: #a4bddb;
+  --text-tertiary: #6f8cb3;
+
+  --border: rgba(122, 173, 232, 0.12);
+  --border-strong: rgba(122, 173, 232, 0.24);
+
+  --primary: #5a91d2;
+  --primary-hover: #71a4e0;
+  --primary-fg: #091324;
+  --accent: #74a9e6;
+  --accent-deep: #96c1f2;
+  --accent-soft: rgba(116, 169, 230, 0.18);
+  --badge-bg: #6aa2e3;
+  --badge-fg: #091324;
+
+  --status-ok: #4ade80;
+  --status-wait: #fbbf24;
+
+  --shadow-sm: 0 1px 2px rgba(4, 10, 22, 0.3);
+  --shadow-md: 0 4px 18px rgba(4, 10, 22, 0.42);
+  --shadow-lg: 0 16px 48px rgba(4, 10, 22, 0.6);
+
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 56px);
+  overflow-x: clip;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  font: 400 14.5px/1.55 var(--font-sans);
+  color: var(--text);
+  background-color: var(--bg);
+  /* Subtle atmospheric sky-blue daylight gradient at the very top of the page */
+  background-image: radial-gradient(ellipse 90% 340px at 50% -40px, var(--brand-blue-soft), transparent 72%);
+  background-repeat: no-repeat;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+html.scroll-locked,
+body.scroll-locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body.scroll-locked {
+  padding-right: var(--scrollbar-comp, 0px);
+}
+
+body.scroll-locked header {
+  padding-right: var(--scrollbar-comp, 0px);
+}
+
+
+::selection {
+  background: var(--brand-blue-soft);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+}
+
+button, a, input, select, label {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  margin: 0;
+  color: var(--text);
+}

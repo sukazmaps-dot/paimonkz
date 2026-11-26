@@ -1,0 +1,263 @@
+[
+  {
+    "id": 9001,
+    "title": "Мегуми Фушигуро (Магическая битва)",
+    "category": "Фигурки",
+    "fandom": "Магическая битва",
+    "price": 11500,
+    "inStock": true,
+    "image": "img/products/figure-deku.webp",
+    "gallery": [
+      "img/products/figure-deku.webp",
+      "img/products/figure-deku-macro.webp"
+    ],
+    "passport": "19 см · PVC/ABS · акриловая подставка",
+    "badge": "Хит",
+    "fit": "cover"
+  },
+  {
+    "id": 9002,
+    "title": "Сатору Годжо (Магическая битва)",
+    "category": "Фигурки",
+    "fandom": "Магическая битва",
+    "price": 13900,
+    "inStock": true,
+    "image": "img/products/figure-gojo.webp",
+    "gallery": [
+      "img/products/figure-gojo.webp",
+      "img/products/figure-gojo-macro.webp"
+    ],
+    "passport": "21 см · PVC · прозрачная база",
+    "badge": "Хит",
+    "fit": "cover"
+  },
+  {
+    "id": 9003,
+    "title": "Ророноа Зоро · 3 катаны (Ван-Пис)",
+    "category": "Фигурки",
+    "fandom": "Ван-Пис",
+    "price": 14800,
+    "inStock": true,
+    "image": "img/products/figure-zoro.webp",
+    "gallery": [
+      "img/products/figure-zoro.webp",
+      "img/products/figure-zoro-macro.webp"
+    ],
+    "passport": "22 см · PVC · диорамная база",
+    "fit": "cover"
+  },
+  {
+    "id": 9004,
+    "title": "Незуко в розовом кимоно (Клинок)",
+    "category": "Фигурки",
+    "fandom": "Клинок, рассекающий демонов",
+    "price": 9800,
+    "inStock": false,
+    "image": "img/products/figure-nezuko.webp",
+    "gallery": [
+      "img/products/figure-nezuko.webp",
+      "img/products/figure-nezuko-macro.webp"
+    ],
+    "passport": "15 см · PVC · деревянная подставка",
+    "fit": "cover"
+  },
+  {
+    "id": 9005,
+    "title": "Сёнэн-манга, коллекционный том 1",
+    "category": "Манга",
+    "fandom": "Человек-бензопила",
+    "price": 4500,
+    "inStock": true,
+    "image": "img/products/manga-chainsaw.webp",
+    "gallery": [
+      "img/products/manga-chainsaw.webp",
+      "img/products/manga-chainsaw-macro.webp"
+    ],
+    "passport": "216 стр. · суперобложка · мягкий переплёт",
+    "badge": "Новинка",
+    "fit": "cover"
+  },
+  {
+    "id": 9006,
+    "title": "Берсерк · Deluxe Edition, том 1",
+    "category": "Манга",
+    "fandom": "Берсерк",
+    "price": 16500,
+    "inStock": true,
+    "image": "img/products/manga-berserk.webp",
+    "gallery": [
+      "img/products/manga-berserk.webp",
+      "img/products/manga-berserk-macro.webp"
+    ],
+    "passport": "696 стр. · твёрдый переплёт · ляссе",
+    "badge": "Хит",
+    "fit": "cover"
+  },
+  {
+    "id": 9007,
+    "title": "Бустер-бокс Pokémon Collector Pack",
+    "category": "Карточки",
+    "fandom": "Pokémon",
+    "price": 8900,
+    "inStock": true,
+    "image": "img/products/card-booster.webp",
+    "gallery": [
+      "img/products/card-booster.webp",
+      "img/products/card-booster-macro.webp"
+    ],
+    "passport": "Запечатанный дисплей · фойл-бустер + голо-блик",
+    "badge": "Новинка",
+    "fit": "cover"
+  },
+  {
+    "id": 9008,
+    "title": "Карта Blue-Eyes Dragon (в слэбе)",
+    "category": "Карточки",
+    "fandom": "Yu-Gi-Oh!",
+    "price": 6400,
+    "inStock": true,
+    "image": "img/products/card-dragon.webp",
+    "gallery": [
+      "img/products/card-dragon.webp",
+      "img/products/card-dragon-macro.webp"
+    ],
+    "passport": "Акриловый магнитный кейс · Ultra Rare + голо-блик",
+    "fit": "cover"
+  },
+  {
+    "id": 9009,
+    "title": "Ночная рамен-лавка",
+    "category": "Lego",
+    "price": 11500,
+    "inStock": true,
+    "image": "img/products/lego-ramen.webp",
+    "gallery": [
+      "img/products/lego-ramen.webp",
+      "img/products/lego-ramen-macro.webp"
+    ],
+    "passport": "428 деталей · минифигурка повара · фонари",
+    "badge": "Хит",
+    "fit": "cover"
+  },
+  {
+    "id": 9010,
+    "title": "Чиби-Меха RX",
+    "category": "Lego",
+    "price": 8900,
+    "inStock": false,
+    "image": "img/products/lego-mecha.webp",
+    "gallery": [
+      "img/products/lego-mecha.webp",
+      "img/products/lego-mecha-macro.webp"
+    ],
+    "passport": "312 деталей · подвижные суставы · клинок",
+    "fit": "cover"
+  },
+  {
+    "id": 9011,
+    "title": "Храм Тории и Сакура",
+    "category": "Lego",
+    "price": 14200,
+    "inStock": true,
+    "image": "img/products/lego-shrine.webp",
+    "gallery": [
+      "img/products/lego-shrine.webp",
+      "img/products/lego-shrine-macro.webp"
+    ],
+    "passport": "540 деталей · мостик, пруд и сакура",
+    "badge": "Новинка",
+    "fit": "cover"
+  },
+  {
+    "id": 9012,
+    "title": "Кибер-байк Нео-Токио",
+    "category": "Lego",
+    "price": 9600,
+    "inStock": true,
+    "image": "img/products/lego-cyberbike.webp",
+    "gallery": [
+      "img/products/lego-cyberbike.webp",
+      "img/products/lego-cyberbike-macro.webp"
+    ],
+    "passport": "365 деталей · коллекционная подставка",
+    "fit": "cover"
+  },
+  {
+    "id": 9013,
+    "title": "Косплей-парик лавандовый 80 см",
+    "category": "Парики",
+    "price": 12900,
+    "inStock": true,
+    "image": "img/products/wig-purple.webp",
+    "gallery": [
+      "img/products/wig-purple.webp",
+      "img/products/wig-purple-macro.webp"
+    ],
+    "passport": "Термоволокно до 180 °C · выбор комплекта",
+    "optionLabel": "Комплект",
+    "options": [
+      "Только парик",
+      "Парик + шапочка",
+      "Полный набор + расчёска"
+    ],
+    "badge": "Хит",
+    "fit": "cover"
+  },
+  {
+    "id": 9014,
+    "title": "Косплей-парик розовый с хвостиками",
+    "category": "Парики",
+    "price": 14500,
+    "inStock": true,
+    "image": "img/products/wig-pink.webp",
+    "gallery": [
+      "img/products/wig-pink.webp",
+      "img/products/wig-pink-macro.webp"
+    ],
+    "passport": "Съёмные хвосты-клипсы · выбор комплекта",
+    "optionLabel": "Комплект",
+    "options": [
+      "Только парик",
+      "Парик + шапочка",
+      "Полный набор + расчёска"
+    ],
+    "badge": "Новинка",
+    "fit": "cover"
+  },
+  {
+    "id": 9015,
+    "title": "Рубашка оверсайз «Волна Канагавы»",
+    "category": "Одежда",
+    "price": 13500,
+    "inStock": true,
+    "image": "img/products/shirt-wave.webp",
+    "gallery": [
+      "img/products/shirt-wave.webp",
+      "img/products/shirt-wave-macro.webp"
+    ],
+    "passport": "Хлопок/вискоза · выбор размера S / M / L / XL",
+    "optionLabel": "Размер",
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "badge": "Хит",
+    "fit": "cover"
+  },
+  {
+    "id": 9016,
+    "title": "Кепка Paimon со звездой",
+    "category": "Одежда",
+    "price": 5900,
+    "inStock": true,
+    "image": "img/products/cap-paimon.webp",
+    "gallery": [
+      "img/products/cap-paimon.webp",
+      "img/products/cap-paimon-macro.webp"
+    ],
+    "passport": "100% хлопок · объёмная вышивка · One Size",
+    "fit": "cover"
+  }
+]

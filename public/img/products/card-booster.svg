@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef9c3"/><stop offset="100%" stop-color="#fde047"/></linearGradient>
+    <linearGradient id="pack" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="24" fill="url(#bg)"/>
+  <!-- Booster foil pack -->
+  <rect x="66" y="34" width="108" height="172" rx="10" fill="url(#pack)" stroke="#14284f" stroke-width="4.5"/>
+  <rect x="66" y="34" width="108" height="20" fill="#14284f"/>
+  <rect x="66" y="186" width="108" height="20" fill="#14284f"/>
+  <!-- Holo emblem -->
+  <circle cx="120" cy="120" r="38" fill="#fff" stroke="#14284f" stroke-width="4"/>
+  <path d="M120 88l8 20 22 3-16 14 4 21-18-10-18 10 4-21-16-14 22-3z" fill="#facc15" stroke="#14284f" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,255 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 16;
+  padding-top: env(safe-area-inset-top, 0px);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 28px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--brand-blue-border);
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease);
+}
+
+.brand:hover .logo {
+  transform: scale(1.05);
+}
+
+.brand-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.brand-name {
+  font: 700 15.5px/1.15 var(--font-display);
+  letter-spacing: -0.025em;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-loc {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-search {
+  position: relative;
+  flex: 1 1 200px;
+  max-width: 440px;
+  min-width: 150px;
+  margin: 0 auto;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  transition: color 0.16s ease;
+}
+
+nav a:hover {
+  color: var(--text);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Whisper-thin Editorial Intro Band */
+.intro-band {
+  padding: 28px 0 20px;
+}
+
+.intro-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 28px;
+  flex-wrap: wrap;
+}
+
+.intro-text {
+  min-width: 0;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.meta-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--brand-blue);
+  flex-shrink: 0;
+}
+
+.intro-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Sticky Category Strip */
+.cat-sticky {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 14;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.cat-bar {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 0 28px;
+  scroll-padding-inline: 28px;
+  max-width: 1280px;
+  margin: 0 auto;
+  scrollbar-width: none;
+}
+
+.cat-bar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Catalog Section */
+.catalog-section {
+  padding: 28px 0 64px;
+}
+
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.catalog-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(212px, 1fr));
+  gap: 26px 18px;
+}
+
+/* Editorial Store Footer Band */
+.visit-section {
+  padding: 48px 0;
+  border-top: 1px solid var(--border);
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.visit-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.visit-eyebrow {
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-tertiary);
+}
+
+.visit-col h3 {
+  margin: 2px 0 0;
+  font: 600 17px/1.3 var(--font-display);
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.visit-col p {
+  margin: 2px 0 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.visit-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  color: var(--text-tertiary);
+  padding: 20px 0 calc(20px + env(safe-area-inset-bottom, 0px));
+}
+
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 400;
+}

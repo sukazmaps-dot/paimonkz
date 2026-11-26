@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ccfbf1"/><stop offset="100%" stop-color="#99f6e4"/></linearGradient>
+    <linearGradient id="tee" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="24" fill="url(#bg)"/>
+  <circle cx="120" cy="122" r="78" fill="#fff" opacity=".65"/>
+  <!-- Shirt silhouette -->
+  <path d="M84 56l36 16 36-16 42 28-18 32-20-10v84H80v-84l-20 10-18-32z" fill="url(#tee)" stroke="#14284f" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M92 58l28 28 28-28" fill="#fff" stroke="#14284f" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="120" y1="86" x2="120" y2="190" stroke="#14284f" stroke-width="3.5"/>
+  <!-- Tropical flowers / stars -->
+  <circle cx="98" cy="116" r="10" fill="#ff6fae" stroke="#14284f" stroke-width="3"/>
+  <circle cx="144" cy="144" r="11" fill="#fde047" stroke="#14284f" stroke-width="3"/>
+  <circle cx="98" cy="162" r="8" fill="#fff" stroke="#14284f" stroke-width="3"/>
+  <circle cx="142" cy="106" r="7" fill="#a7f3d0" stroke="#14284f" stroke-width="3"/>
+</svg>
