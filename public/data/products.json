@@ -6,10 +6,10 @@
     "fandom": "Магическая битва",
     "price": 11500,
     "inStock": true,
-    "image": "img/products/figure-deku.webp",
+    "image": "img/products/figure-megumi.webp",
     "gallery": [
-      "img/products/figure-deku.webp",
-      "img/products/figure-deku-macro.webp"
+      "img/products/figure-megumi.webp",
+      "img/products/figure-megumi-macro.webp"
     ],
     "passport": "19 см · PVC/ABS · акриловая подставка",
     "badge": "Хит",

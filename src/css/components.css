@@ -1191,6 +1191,10 @@ dialog {
   transition: opacity 0.22s var(--ease), transform 0.22s var(--ease);
 }
 
+dialog:not([open]) {
+  display: none;
+}
+
 dialog[open] {
   opacity: 1;
   transform: scale(1);
@@ -1218,6 +1222,10 @@ dialog::backdrop {
   overflow: visible;
   pointer-events: none;
   margin: 0;
+}
+
+.modal-head-title {
+  display: none;
 }
 
 .modal-top .x {

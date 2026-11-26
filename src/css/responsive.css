@@ -283,19 +283,20 @@
     margin: 0;
     width: 100%;
     max-width: 100%;
-    height: fit-content;
+    height: auto;
     max-height: 92dvh;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    -webkit-overflow-scrolling: touch;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
     border-left: 0;
     border-right: 0;
     border-bottom: 0;
     border-radius: 22px 22px 0 0;
-    padding: 10px 16px 0;
+    padding: 0;
     transform: translateY(24px);
   }
   dialog[open] {
+    display: flex;
     transform: translateY(0);
   }
   @starting-style {
@@ -304,15 +305,45 @@
       transform: translateY(24px);
     }
   }
-  #modalBody {
-    padding-bottom: calc(24px + max(16px, env(safe-area-inset-bottom, 0px)));
+  dialog .sheet-handle {
+    flex-shrink: 0;
+    margin: 10px auto 2px;
   }
   .modal-top {
-    top: 8px;
+    position: static;
+    flex-shrink: 0;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 2px 16px 10px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    pointer-events: auto;
+  }
+  .modal-head-title {
+    display: inline-block;
+    font: 700 15px var(--font-display);
+    letter-spacing: -0.02em;
+    color: var(--text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .modal-top .x {
-    margin-top: -4px;
-    margin-right: -4px;
+    margin: 0;
+    background: var(--surface-subtle);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  #modalBody {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 14px 16px calc(24px + max(16px, env(safe-area-inset-bottom, 0px)));
   }
   .modal-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -345,6 +376,11 @@
     margin-top: 0;
     padding-top: 14px;
     gap: 12px;
+  }
+  .modal-stepper {
+    height: 44px;
+    grid-template-columns: 44px 1fr 44px;
+    font-size: 13px;
   }
 
   /* Floating Thumb-Zone Mobile Cart Dock */
@@ -428,7 +464,19 @@
     transform: translateY(0);
   }
   .related-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .related-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .related-card {
+    flex: 0 0 156px;
+    scroll-snap-align: start;
   }
   .scroll-top-btn {
     right: 16px;

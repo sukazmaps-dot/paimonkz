@@ -46,5 +46,5 @@ export async function loadProducts(): Promise<{ items: Product[]; source: string
     };
   });
 
-  return { items: interleaveByCategory(base), source: 'products.json (v19)' };
+  return { items: interleaveByCategory(base), source: 'products.json (v22)' };
 }

@@ -672,6 +672,8 @@ function getRelatedProducts(p: Product): Product[] {
 }
 
 function renderModalContent(p: Product) {
+  const headTitle = document.getElementById('modalHeadTitle');
+  if (headTitle) headTitle.textContent = p.category || 'О товаре';
   const photos = p.gallery && p.gallery.length > 0 ? p.gallery : p.image ? [p.image] : [];
   const safeIdx = Math.min(modalPhotoIdx, Math.max(0, photos.length - 1));
   const currentImg = photos[safeIdx];
@@ -807,6 +809,7 @@ function openProductModal(id: number) {
   const dialog = $<HTMLDialogElement>('productModal');
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
+  $('modalBody').scrollTop = 0;
   syncScrollLock();
 }
 
